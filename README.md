@@ -10,6 +10,7 @@ This project analyzes the stock market data of Adani Enterprises using Python li
 * Exporting cleaned data to CSV.
 
 ## Technologies Used:
+
 * Python
 * Jupyter Notebook
 * Pandas
