@@ -16,3 +16,6 @@ This project analyzes the stock market data of Adani Enterprises using Python li
 * Pandas
 * NumPy
 * Matplotlib
+
+**AUTHOR**
+SHARVESH PANDEY
